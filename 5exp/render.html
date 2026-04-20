@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Awesome-pyecharts</title>
+                <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
+
+    
+</head>
+<body >
+    <div id="cfd6ffca761b4b0285c7d811d7f739b4" class="chart-container" style="width:900px; height:500px; "></div>
+    <script>
+        var chart_cfd6ffca761b4b0285c7d811d7f739b4 = echarts.init(
+            document.getElementById('cfd6ffca761b4b0285c7d811d7f739b4'), 'white', {renderer: 'canvas'});
+        var option_cfd6ffca761b4b0285c7d811d7f739b4 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "Rider Intention Evolution",
+            "data": [
+                {
+                    "name": "Phase I\nRule Compliance"
+                },
+                {
+                    "name": "Phase I\nAnxiety-Driven"
+                },
+                {
+                    "name": "Phase I\nRisk Aversion"
+                },
+                {
+                    "name": "Phase II\nRule Compliance"
+                },
+                {
+                    "name": "Phase II\nAnxiety-Driven"
+                },
+                {
+                    "name": "Phase II\nRisk Aversion"
+                },
+                {
+                    "name": "Phase III\nRule Compliance"
+                },
+                {
+                    "name": "Phase III\nAnxiety-Driven"
+                },
+                {
+                    "name": "Phase III\nRisk Aversion"
+                }
+            ],
+            "links": [
+                {
+                    "source": "Phase I\nRule Compliance",
+                    "target": "Phase II\nRule Compliance",
+                    "value": 27,
+                    "lineStyle": {
+                        "color": "#2E86AB",
+                        "opacity": 0.7
+                    }
+                },
+                {
+                    "source": "Phase I\nRule Compliance",
+                    "target": "Phase II\nAnxiety-Driven",
+                    "value": 48,
+                    "lineStyle": {
+                        "color": "#2E86AB",
+                        "opacity": 0.7
+                    }
+                },
+                {
+                    "source": "Phase I\nRule Compliance",
+                    "target": "Phase II\nRisk Aversion",
+                    "value": 19,
+                    "lineStyle": {
+                        "color": "#2E86AB",
+                        "opacity": 0.7
+                    }
+                },
+                {
+                    "source": "Phase I\nAnxiety-Driven",
+                    "target": "Phase II\nAnxiety-Driven",
+                    "value": 3,
+                    "lineStyle": {
+                        "color": "#A23B72",
+                        "opacity": 0.7
+                    }
+                },
+                {
+                    "source": "Phase I\nRisk Aversion",
+                    "target": "Phase II\nRisk Aversion",
+                    "value": 1,
+                    "lineStyle": {
+                        "color": "#F18F01",
+                        "opacity": 0.7
+                    }
+                },
+                {
+                    "source": "Phase I\nRisk Aversion",
+                    "target": "Phase II\nAnxiety-Driven",
+                    "value": 2,
+                    "lineStyle": {
+                        "color": "#F18F01",
+                        "opacity": 0.7
+                    }
+                },
+                {
+                    "source": "Phase II\nRule Compliance",
+                    "target": "Phase III\nRisk Aversion",
+                    "value": 27,
+                    "lineStyle": {
+                        "color": "#2E86AB",
+                        "opacity": 0.7
+                    }
+                },
+                {
+                    "source": "Phase II\nAnxiety-Driven",
+                    "target": "Phase III\nRisk Aversion",
+                    "value": 53,
+                    "lineStyle": {
+                        "color": "#A23B72",
+                        "opacity": 0.7
+                    }
+                },
+                {
+                    "source": "Phase II\nRisk Aversion",
+                    "target": "Phase III\nRisk Aversion",
+                    "value": 20,
+                    "lineStyle": {
+                        "color": "#F18F01",
+                        "opacity": 0.7
+                    }
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 20,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "fontSize": 12,
+                "fontFamily": "Times New Roman",
+                "valueAnimation": false
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.6,
+                "curveness": 0.3,
+                "type": "solid"
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "Rider Intention Evolution"
+            ],
+            "selected": {},
+            "show": true,
+            "left": "2%",
+            "top": "20%",
+            "orient": "vertical",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "textStyle": {
+                "fontFamily": "Times New Roman",
+                "fontSize": 10
+            },
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "formatter": "{b}: {c} riders",
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Dynamic Evolution of Rider Decision-Making Intentions",
+            "target": "blank",
+            "subtext": "Behavioral Pattern Analysis Across 30-Day Observation Period",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontWeight": "bold",
+                "fontFamily": "Times New Roman",
+                "fontSize": 16
+            },
+            "subtextStyle": {
+                "fontFamily": "Times New Roman",
+                "fontSize": 12
+            }
+        }
+    ]
+};
+        chart_cfd6ffca761b4b0285c7d811d7f739b4.setOption(option_cfd6ffca761b4b0285c7d811d7f739b4);
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+// Experiment Performance Analysis
+digraph ExperimentPerformance {
+	fontsize=16 label="Experiment Performance Analysis
+Based on System Utility" rankdir=LR size="8,5"
+	node [fontname=Arial shape=box style=filled]
+	Center [label="Performance Categories" fillcolor=lightblue shape=ellipse]
+	"High Performance" [label="High Performance" fillcolor=lightgreen]
+	Center -> "High Performance"
+	"Medium Performance" [label="Medium Performance" fillcolor=yellow]
+	Center -> "Medium Performance"
+	"Low Performance" [label="Low Performance" fillcolor=lightcoral]
+	Center -> "Low Performance"
+	exp1 [label="exp1
+Utility: 217708.14" fillcolor=lightgreen]
+	"High Performance" -> exp1
+	exp2 [label="exp2
+Utility: 214009.66" fillcolor=yellow]
+	"Medium Performance" -> exp2
+	exp3 [label="exp3
+Utility: 222363.58" fillcolor=lightgreen]
+	"High Performance" -> exp3
+	exp4 [label="exp4
+Utility: 202787.52" fillcolor=lightcoral]
+	"Low Performance" -> exp4
+	exp5 [label="exp5
+Utility: 203752.84" fillcolor=lightcoral]
+	"Low Performance" -> exp5
+}

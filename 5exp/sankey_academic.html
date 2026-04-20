@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Awesome-pyecharts</title>
+                <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
+
+    
+</head>
+<body >
+    <div id="9828cbb0581d4c92b44074d47c08f7fe" class="chart-container" style="width:1000px; height:600px; "></div>
+    <script>
+        var chart_9828cbb0581d4c92b44074d47c08f7fe = echarts.init(
+            document.getElementById('9828cbb0581d4c92b44074d47c08f7fe'), 'white', {renderer: 'canvas'});
+        var option_9828cbb0581d4c92b44074d47c08f7fe = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "Inter-Phase Transition",
+            "data": [
+                {
+                    "name": "1_Rule Compliance"
+                },
+                {
+                    "name": "1_Anxiety"
+                },
+                {
+                    "name": "1_Risk Aversion"
+                },
+                {
+                    "name": "2_Rule Compliance"
+                },
+                {
+                    "name": "2_Anxiety"
+                },
+                {
+                    "name": "2_Risk Aversion"
+                },
+                {
+                    "name": "3_Rule Compliance"
+                },
+                {
+                    "name": "3_Anxiety"
+                },
+                {
+                    "name": "3_Risk Aversion"
+                }
+            ],
+            "links": [
+                {
+                    "source": "1_Rule Compliance",
+                    "target": "2_Rule Compliance",
+                    "value": 27,
+                    "lineStyle": {
+                        "color": "#1f77b4",
+                        "opacity": 0.6
+                    }
+                },
+                {
+                    "source": "2_Rule Compliance",
+                    "target": "3_Risk Aversion",
+                    "value": 27,
+                    "lineStyle": {
+                        "color": "#1f77b4",
+                        "opacity": 0.6
+                    }
+                },
+                {
+                    "source": "1_Rule Compliance",
+                    "target": "2_Anxiety",
+                    "value": 48,
+                    "lineStyle": {
+                        "color": "#1f77b4",
+                        "opacity": 0.6
+                    }
+                },
+                {
+                    "source": "2_Anxiety",
+                    "target": "3_Risk Aversion",
+                    "value": 53,
+                    "lineStyle": {
+                        "color": "#ff7f0e",
+                        "opacity": 0.6
+                    }
+                },
+                {
+                    "source": "1_Rule Compliance",
+                    "target": "2_Risk Aversion",
+                    "value": 19,
+                    "lineStyle": {
+                        "color": "#1f77b4",
+                        "opacity": 0.6
+                    }
+                },
+                {
+                    "source": "2_Risk Aversion",
+                    "target": "3_Risk Aversion",
+                    "value": 20,
+                    "lineStyle": {
+                        "color": "#2ca02c",
+                        "opacity": 0.6
+                    }
+                },
+                {
+                    "source": "1_Anxiety",
+                    "target": "2_Anxiety",
+                    "value": 3,
+                    "lineStyle": {
+                        "color": "#ff7f0e",
+                        "opacity": 0.6
+                    }
+                },
+                {
+                    "source": "1_Risk Aversion",
+                    "target": "2_Risk Aversion",
+                    "value": 1,
+                    "lineStyle": {
+                        "color": "#2ca02c",
+                        "opacity": 0.6
+                    }
+                },
+                {
+                    "source": "1_Risk Aversion",
+                    "target": "2_Anxiety",
+                    "value": 2,
+                    "lineStyle": {
+                        "color": "#2ca02c",
+                        "opacity": 0.6
+                    }
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 16,
+            "nodeGap": 20,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "fontSize": 12,
+                "valueAnimation": false
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.6,
+                "curveness": 0.5,
+                "type": "solid"
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "Inter-Phase Transition"
+            ],
+            "selected": {},
+            "show": true,
+            "left": "5%",
+            "top": "10%",
+            "orient": "vertical",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Dynamic Evolution of Riders\u2019 Decision-Making Intents (N=100)",
+            "target": "blank",
+            "subtext": "30-Day Observation Period: Phase I (Days 1\u201310) \u2192 Phase II (Days 11\u201320) \u2192 Phase III (Days 21\u201330)",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontWeight": "bold",
+                "fontSize": 18
+            },
+            "subtextStyle": {
+                "fontSize": 14
+            }
+        }
+    ]
+};
+        chart_9828cbb0581d4c92b44074d47c08f7fe.setOption(option_9828cbb0581d4c92b44074d47c08f7fe);
+    </script>
+</body>
+</html>
